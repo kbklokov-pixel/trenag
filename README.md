@@ -1,0 +1,2 @@
+# trenag
+ssulki na trenagery
